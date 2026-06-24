@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "examen-bd",
+  "compatibility_date": "2026-06-14",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "biblioteca"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
